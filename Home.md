@@ -1,4 +1,4 @@
-# Welcome to **dungeon-crawler** Wiki
+# Welcome to dungeon-crawler Wiki
 
 This wiki documents the class structure and relationships in the dungeon crawler game.
 
