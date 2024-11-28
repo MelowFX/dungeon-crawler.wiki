@@ -2,10 +2,10 @@
 
 ## Classes
 * [Overview](Classes-Overview)
-* [Character](Character-Class)
-* [Hero](Hero-Class)
-* [Enemy](Enemy-Class)
-* [Items](Item-System)
+* [Character](Character)
+* [Hero](Hero)
+* [Enemy](Enemy)
+* [Items](Item)
 * [Actions](Actions)
 
 ## Additional Info
