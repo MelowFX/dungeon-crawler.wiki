@@ -1,4 +1,4 @@
-# [Project Name]
+# dungeon-crawler
 
 ## Classes
 * [Overview](Classes-Overview)
