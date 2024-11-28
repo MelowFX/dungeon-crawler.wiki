@@ -1,4 +1,4 @@
-#### Character (Base Class) 👤
+# Character (Base Class) 👤
 **Purpose:** Represents any character in the game (either a hero or an enemy).
 
 **Attributes:**
