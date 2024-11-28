@@ -1,4 +1,4 @@
-# 4. Item 📦
+# Item 📦
 **Purpose:** Represents an item in the game (e.g., potions, spellbooks).
 
 **Attributes:**
