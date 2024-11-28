@@ -1,8 +1,6 @@
 # 1. Character (Base Class) 👤
 **Purpose:** Represents any character in the game (either a hero or an enemy).
 
-***
-
 **Attributes:**
 - `name`: Character’s name.
 - `health`, `health_max`: Health points and maximum health.
