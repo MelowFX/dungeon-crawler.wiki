@@ -1,6 +1,8 @@
 # 1. Character (Base Class) 👤
 **Purpose:** Represents any character in the game (either a hero or an enemy).
 
+***
+
 **Attributes:**
 - `name`: Character’s name.
 - `health`, `health_max`: Health points and maximum health.
@@ -19,7 +21,7 @@
 **Description:**  
 The `Character` class serves as the base for both the `Hero` and `Enemy` classes.
 
----
+***
 
 # 2. Hero (Subclass of Character) 🦸‍♂️
 **Purpose:** Represents the player's character in the game.
@@ -36,7 +38,7 @@ The `Character` class serves as the base for both the `Hero` and `Enemy` classes
 **Description:**  
 The `Hero` class extends the `Character` class and adds unique attributes and abilities such as gaining experience and using magical abilities.
 
----
+***
 
 # 3. Enemy (Subclass of Character) 👹
 **Purpose:** Represents an enemy character in the dungeon.
