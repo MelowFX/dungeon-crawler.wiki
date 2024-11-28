@@ -1,4 +1,4 @@
-# 3. Enemy (Subclass of Character) 👹
+# Enemy (Subclass of Character) 👹
 **Purpose:** Represents an enemy character in the dungeon.
 
 **Attributes:**  
