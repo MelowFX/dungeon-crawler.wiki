@@ -13,3 +13,15 @@
 
 **Description:**  
 Items can be added to the hero’s inventory and used during the game. Subclasses (e.g., `Potion`) define the specific effects of the items.
+
+---
+
+# Potion (Subclass of Item) ⚗️
+**Purpose:** A subclass of `Item` specifically for potions.
+
+**Methods:**
+- `use()`: Restores the hero's health to full when used.
+
+**Description:**  
+The `Potion` class extends the `Item` class and defines specific behavior for healing items.
+
